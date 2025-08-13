@@ -1,0 +1,4 @@
+streamlit
+zxcvbn
+passlib
+python-Levenshtein
